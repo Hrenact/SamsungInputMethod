@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.x80.keyboardtest">
+ <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="36" />
+ <application android:label="键盘输入测试" android:theme="@android:style/Theme.Material.NoActionBar" android:allowBackup="false">
+  <provider android:name=".Sample" android:authorities="local.x80.keyboardtest.sample" android:exported="false" android:grantUriPermissions="true" />
+  <activity android:name=".Test" android:exported="true" android:windowSoftInputMode="adjustResize|stateVisible" />
+ </application>
+</manifest>
